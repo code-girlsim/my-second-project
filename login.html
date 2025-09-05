@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="h-screen flex">
+     <div class="hidden md:flex w-1/2 bg-pink-900 text-white flex-col justify-center items-center p-10">
+    <h1 class="text-4xl font-bold mb-4">Start Your Journey with Us</h1>
+    <p class="max-w-md text-lg opacity-80">
+      We're crafting an attractive UI/UX Design that can solve problems.
+    </p>
+  </div>
+
+    <div class="flex w-full md:w-1/2 items-center justify-center bg-white">
+    <div class="w-full max-w-md p-8">
+      <h2 class="text-2xl font-bold mb-6 text-center">Welcome Back</h2>
+      <p class="text-center text-gray-500 mb-6">Sign in to your account</p>
+
+      <form id="loginForm" class="space-y-4">
+        <div>
+          <input
+            id="loginEmail"
+            type="email"
+            placeholder="Email"
+            class="w-full p-3 border rounded border-pink-600 focus:outline-none focus:border-pink-600 focus:ring-2 focus:ring-pink-600"
+            required
+          />
+        </div>
+
+        <div>
+          <input
+            id="loginPassword"
+            type="password"
+            placeholder="Password"
+            class="w-full p-3 border rounded border-pink-600 focus:outline-none focus:ring-2 focus:border-pink-600 focus:ring-pink-600"
+            required
+          />
+        </div>
+
+        
+        <div class="flex items-center justify-between text-sm">
+          <label class="flex items-center">
+            <input type="checkbox" class="mr-2" >
+            Remember me
+          </label>
+          <a href="forgotpassword.html" target="_blank" class="text-pink-600 hover:underline ">Forgot Password?</a>
+        </div>
+
+       
+        <button
+          type="submit"
+          class="w-full bg-pink-900 text-white py-3 rounded-lg font-semibold hover:bg-pink-700 transition"
+        >
+          Sign In
+        </button>
+
+       
+        <div class="flex items-center my-4">
+          <hr class="flex-grow border-gray-300">
+          <span class="px-2 text-gray-500 text-sm">or</span>
+          <hr class="flex-grow border-gray-300">
+        </div>
+
+       
+        <button
+          type="button"
+          class="w-full border border-gray-300 py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-gray-100 transition"
+        >
+          <img src="https://www.svgrepo.com/show/355037/google.svg" alt="Google" class="w-5 h-5">
+          <span>Sign in with Google</span>
+        </button>
+      </form>
+
+     
+      <p class="mt-6 text-center text-sm">
+        Don't have an account?
+        <a href="signup.html" target="_blank" class="text-pink-600 font-semibold hover:underline">Sign Up</a>
+      </p>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+  </body>
+</html>

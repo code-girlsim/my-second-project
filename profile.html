@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Skillora.io</title>
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="flex h-screen bg-gray-100">
+    <aside class="w-64 bg-pink-900 text-white flex flex-col">
+      <div class="p-6 font-bold text-2xl">Skillora.io</div>
+      <nav class="flex-1">
+        <a href="dashboard.html" class="block py-2 px-4 hover:bg-pink-700"
+          >🏠 Dashboard</a
+        >
+        <a href="courses.html" class="block py-2 px-4 hover:bg-pink-700"
+          >📚 Courses</a
+        >
+        <a href="assignments.html" class="block py-2 px-4 hover:bg-pink-700"
+          >📝 Assignments</a
+        >
+        <a href="profile.html" class="block py-2 px-4 bg-pink-700"
+          >👤 Profile</a
+        >
+      </nav>
+      <button id="logoutBtn" class="block py-2 px-4 bg-pink-700 text-center">
+        🚪 Logout
+      </button>
+    </aside>
+
+    <div class="flex-1 flex flex-col">
+      <header
+        class="flex justify-between items-center bg-white shadow px-6 py-4"
+      >
+        <h1 class="text-xl font-bold">Profile</h1>
+        <div class="flex items-center space-x-3">
+          <img
+            id="dashboardAvatar"
+            src="./assets/avatar.png"
+            alt="avatar"
+            class="w-10 h-10 rounded-full"
+          />
+        </div>
+      </header>
+
+      <main class="p-6 flex justify-center items-center">
+        <div class="bg-white rounded-lg shadow p-6 text-center w-full max-w-sm">
+          <img
+            id="profileAvatar"
+            src="./assets/avatar.png"
+            alt="User Avatar"
+            class="w-24 h-24 rounded-full mx-auto border-4 border-pink-700"
+          />
+          <h2 id="profileName" class="mt-4 text-xl font-bold">John Doe</h2>
+          <p id="profileEmail" class="text-gray-600">johndoe@email.com</p>
+          <button
+            id="editProfileBtn"
+            class="mt-6 bg-pink-700 text-white px-4 py-2 rounded hover:bg-pink-800"
+          >
+            Edit Profile
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
